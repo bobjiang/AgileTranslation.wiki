@@ -4,3 +4,6 @@
 
 # 敏捷词汇表
 [敏捷词汇表](http://agileplus.cn/wiki/agile-glossary)
+
+# 感谢
+翻译教程改编自掘金社区的[翻译教程](https://github.com/xitu/gold-miner/wiki)
